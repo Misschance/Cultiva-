@@ -15,6 +15,6 @@
     "csv-parse": "7.0.3",
     "tsx": "4.23.15",
     "typescript": "~6.0.3",
-    "@types/node": "22.20.5"
+    "@types/node": "26.6.11"
   }
 }
